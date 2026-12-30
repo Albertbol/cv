@@ -1,7 +1,7 @@
 <h1 align="center">Albert Bolush</h1>
 <p align="center"><b>AI Systems Engineer · Cloud Engineer · Product Builder</b></p>
 <p align="center">
-Sweden · <a href="mailto:alb.bolush@gmail.com">alb.bolush@gmail.com</a> · 
+Sweden · <a href="mailto:albert@bolush.se">albert@bolush.se</a> · 
 <a href="https://www.linkedin.com/in/albert-bolush-7a5a9113b">LinkedIn</a> · 
 <a href="https://alb-bolush.medium.com">Medium</a>
 </p>
