@@ -71,7 +71,7 @@ Senior Cloud Engineer working on scalable backend systems, cloud infrastructure,
 ---
 
 ### Zmarta Group · Tech Lead & Fullstack Developer  
-*2019 – 2023 · Sweden*
+*Dec 2018 – Oct 2023 · Sweden*
 
 Tech Lead and Fullstack Developer building fintech products, microservices, and scalable internal systems.
 
